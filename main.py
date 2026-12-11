@@ -1,6 +1,6 @@
 import os
 
-JOKE = "At 1 percent I told my sister I was almost home, then watched my goodbye text type itself out one letter at a time."
+JOKE = "My phone hit 1 percent in the taxi, so the goodbye text to my sister left half typed and the rest to imagination."
 
 
 def main():
